@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T13:37:36+00:00",
+  "generated_at": "2026-12-26T12:54:41+00:00",
   "source_version": "Assistant Installation V5.8",
   "refresh_policy": "Données exportées à la date de génération; aucune actualisation automatique n’est promise.",
   "devices": {
@@ -8247,8 +8247,8 @@
       "site": "https://github.com/Emrodev/IPVIO-Stream",
       "source": "https://github.com/Emrodev/IPVIO-Stream",
       "links": {
-        "android_tv": "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.5.8",
-        "fire_tv": "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.5.8"
+        "android_tv": "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.6",
+        "fire_tv": "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.6"
       },
       "access": "IPVIO n’a ni contenu ni abonnement fourni. Dans l’application, importe ta playlist M3U (URL ou fichier), ton accès Xtream Codes ou un portail Stalker/Ministra autorisé.",
       "note": "Lecteur IPTV sans publicité ni compte IPVIO pour Android TV, Google TV et Fire OS. Ajoute tes propres sources M3U, Xtream ou Stalker : aucune chaîne n’est fournie. EPG, replay et enregistrement dépendent de ta source et de ton matériel. Incompatible Tizen, webOS, tvOS et Vega OS.",
@@ -8260,14 +8260,14 @@
       "platform_support": {
         "android_tv": {
           "status": "publisher_claim_unverified",
-          "checked_on": "2026-12-18",
-          "evidence_url": "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.5.8",
+          "checked_on": "2026-12-26",
+          "evidence_url": "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.6",
           "note": "Android TV/Google TV revendiqué ; vérifier l’asset et les menus de la build."
         },
         "fire_tv": {
           "status": "publisher_claim_unverified",
-          "checked_on": "2026-12-18",
-          "evidence_url": "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.5.8",
+          "checked_on": "2026-12-26",
+          "evidence_url": "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.6",
           "note": "Fire TV revendiqué mais non testé ici ; interrompre si Vega OS."
         }
       },
@@ -8744,7 +8744,7 @@
         "android_tv": [
           [
             "📦 APK direct · Emrodev",
-            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.5.8"
+            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.6"
           ],
           [
             "🔢 Code Downloader 4200542 · raccourci",
@@ -8752,7 +8752,7 @@
           ],
           [
             "📋 Versions publiées · GitHub",
-            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.5.8"
+            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.6"
           ],
           [
             "📥 Downloader · AFTVnews",
@@ -8760,13 +8760,13 @@
           ],
           [
             "📘 Source officielle / documentation",
-            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.5.8"
+            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.6"
           ]
         ],
         "fire_tv": [
           [
             "📦 APK direct · Emrodev",
-            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.5.8"
+            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.6"
           ],
           [
             "🔢 Code Downloader 4200542 · raccourci",
@@ -8774,7 +8774,7 @@
           ],
           [
             "📋 Versions publiées · GitHub",
-            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.5.8"
+            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.6"
           ],
           [
             "📥 Downloader · AFTVnews",
@@ -8782,7 +8782,7 @@
           ],
           [
             "📘 Source officielle / documentation",
-            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.5.8"
+            "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.6"
           ]
         ]
       },
@@ -8795,19 +8795,19 @@
       "official_docs_url": "https://github.com/Emrodev/IPVIO-Stream",
       "catalog_review": "Parcours vérifié : installation, configuration et dépannage par appareil.",
       "latest_release_url": "https://github.com/Emrodev/IPVIO-Stream/releases/latest",
-      "release_version": "v1.5.8",
-      "release_date": "2026-12-18",
-      "release_url": "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.5.8",
+      "release_version": "v1.6",
+      "release_date": "2026-12-26",
+      "release_url": "https://github.com/Emrodev/IPVIO-Stream/releases/tag/v1.6",
       "release_source_url": "https://github.com/Emrodev/IPVIO-Stream",
       "release_provider": "GitHub Releases",
       "release_assets": [
         {
           "name": "IPVIO-Stream.apk",
-          "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.5.8/IPVIO-Stream.apk"
+          "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.6/IPVIO-Stream.apk"
         },
         {
           "name": "update.json",
-          "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.5.8/update.json"
+          "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.6/update.json"
         }
       ],
       "release_notes": [
