@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T16:27:42+00:00",
+  "generated_at": "2026-12-30T14:11:24+00:00",
   "source_version": "Assistant Installation V5.8",
   "refresh_policy": "Données exportées à la date de génération; aucune actualisation automatique n’est promise.",
   "devices": {
@@ -2092,8 +2092,8 @@
       "site": "https://github.com/NuvioMedia/NuvioTVSmart",
       "source": "https://github.com/NuvioMedia/NuvioTVSmart-Installer",
       "links": {
-        "samsung_tv": "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.8.3",
-        "lg_tv": "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.8.3"
+        "samsung_tv": "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.9.6",
+        "lg_tv": "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.9.6"
       },
       "access": "Ouvre Nuvio depuis la TV puis utilise seulement tes sources et extensions autorisées.",
       "note": "Application officielle pour Samsung Tizen, LG webOS et Vega OS selon le modèle. La page NuvioWeb redirige vers ce dépôt ; les capacités et la méthode d’installation changent selon la version du téléviseur.",
@@ -2516,11 +2516,11 @@
         "samsung_tv": [
           [
             "🛠️ Procédure de l’installateur officiel",
-            "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.8.3"
+            "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.9.6"
           ],
           [
             "📦 Paquets TV (vérifier le modèle)",
-            "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.8.3"
+            "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.9.6"
           ],
           [
             "📘 Documentation officielle Nuvio",
@@ -2534,11 +2534,11 @@
         "lg_tv": [
           [
             "🛠️ Procédure de l’installateur officiel",
-            "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.8.3"
+            "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.9.6"
           ],
           [
             "📦 Paquets TV (vérifier le modèle)",
-            "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.8.3"
+            "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.9.6"
           ],
           [
             "📘 Documentation officielle Nuvio",
@@ -2559,14 +2559,14 @@
       "platform_support": {
         "samsung_tv": {
           "status": "publisher_claim_unverified",
-          "checked_on": "2026-12-28",
-          "evidence_url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.8.3",
+          "checked_on": "2026-12-30",
+          "evidence_url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.9.6",
           "note": "Tizen : capacités différentes selon Tizen 4, 5 et 6+ ; installation via l’installateur officiel."
         },
         "lg_tv": {
           "status": "publisher_claim_unverified",
-          "checked_on": "2026-12-28",
-          "evidence_url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.8.3",
+          "checked_on": "2026-12-30",
+          "evidence_url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.9.6",
           "note": "webOS 5+ : Developer Mode, Key Server et IPK requis ; vérifier le modèle."
         }
       },
@@ -2586,70 +2586,74 @@
           "body": "Un paquet Full HD est fourni pour certains téléviseurs LG. Vérifie toujours la définition et le modèle avant l’installation."
         }
       ],
-      "release_version": "1.8.3",
-      "release_date": "2026-12-28",
-      "release_url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.8.3",
+      "release_version": "1.9.6",
+      "release_date": "2026-12-30",
+      "release_url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.9.6",
       "release_source_url": "https://github.com/NuvioMedia/NuvioTVSmart",
       "release_assets": [
         {
-          "name": "NuvioTV-Tizen-1.8.3.wgt",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTV-Tizen-1.8.3.wgt"
+          "name": "NuvioTV-Tizen-1.9.6.wgt",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTV-Tizen-1.9.6.wgt"
         },
         {
-          "name": "NuvioTV-Tizen-1.8.3.wgt.json",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTV-Tizen-1.8.3.wgt.json"
+          "name": "NuvioTV-Tizen-1.9.6.wgt.json",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTV-Tizen-1.9.6.wgt.json"
         },
         {
-          "name": "NuvioTV-Vega-armv7-1.8.3.vpkg",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTV-Vega-armv7-1.8.3.vpkg"
+          "name": "NuvioTV-Vega-armv7-1.9.6.vpkg",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTV-Vega-armv7-1.9.6.vpkg"
         },
         {
-          "name": "NuvioTV-Vega-UI-1.8.3-5630517291d6174aba41fb42817997f2.zip",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTV-Vega-UI-1.8.3-5630517291d6174aba41fb42817997f2.zip"
+          "name": "NuvioTV-Vega-UI-1.9.6-e669ae330f6a0813323e015e884c8647.zip",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTV-Vega-UI-1.9.6-e669ae330f6a0813323e015e884c8647.zip"
         },
         {
-          "name": "NuvioTV-webOS-1.8.3.ipk",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTV-webOS-1.8.3.ipk"
+          "name": "NuvioTV-VIDAA-1.9.6.zip",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTV-VIDAA-1.9.6.zip"
         },
         {
-          "name": "NuvioTV-webOS-FullHD-1.8.3.ipk",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTV-webOS-FullHD-1.8.3.ipk"
+          "name": "NuvioTV-webOS-1.9.6.ipk",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTV-webOS-1.9.6.ipk"
+        },
+        {
+          "name": "NuvioTV-webOS-FullHD-1.9.6.ipk",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTV-webOS-FullHD-1.9.6.ipk"
         },
         {
           "name": "NuvioTVSmart-Installer-AltStore.json",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTVSmart-Installer-AltStore.json"
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTVSmart-Installer-AltStore.json"
         },
         {
-          "name": "NuvioTVSmart-Installer-Android-2.2.1.apk",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTVSmart-Installer-Android-2.2.1.apk"
+          "name": "NuvioTVSmart-Installer-Android-2.3.7.apk",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTVSmart-Installer-Android-2.3.7.apk"
         },
         {
           "name": "NuvioTVSmart-Installer-CLI.tgz",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTVSmart-Installer-CLI.tgz"
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTVSmart-Installer-CLI.tgz"
         },
         {
-          "name": "NuvioTVSmart-Installer-iOS-2.2.1.ipa",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTVSmart-Installer-iOS-2.2.1.ipa"
+          "name": "NuvioTVSmart-Installer-iOS-2.3.7.ipa",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTVSmart-Installer-iOS-2.3.7.ipa"
         },
         {
-          "name": "NuvioTVSmart-Installer-Linux-2.2.1.AppImage",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTVSmart-Installer-Linux-2.2.1.AppImage"
+          "name": "NuvioTVSmart-Installer-Linux-2.3.7.AppImage",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTVSmart-Installer-Linux-2.3.7.AppImage"
         },
         {
-          "name": "NuvioTVSmart-Installer-macOS-arm64-2.2.1.zip",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTVSmart-Installer-macOS-arm64-2.2.1.zip"
+          "name": "NuvioTVSmart-Installer-macOS-arm64-2.3.7.zip",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTVSmart-Installer-macOS-arm64-2.3.7.zip"
         },
         {
-          "name": "NuvioTVSmart-Installer-macOS-x64-2.2.1.zip",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTVSmart-Installer-macOS-x64-2.2.1.zip"
+          "name": "NuvioTVSmart-Installer-macOS-x64-2.3.7.zip",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTVSmart-Installer-macOS-x64-2.3.7.zip"
         },
         {
-          "name": "NuvioTVSmart-Installer-Windows-2.2.1.exe",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTVSmart-Installer-Windows-2.2.1.exe"
+          "name": "NuvioTVSmart-Installer-Windows-2.3.7.exe",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTVSmart-Installer-Windows-2.3.7.exe"
         },
         {
-          "name": "NuvioTVSmart-Installer-Windows-2.2.1.exe.blockmap",
-          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.3/NuvioTVSmart-Installer-Windows-2.2.1.exe.blockmap"
+          "name": "NuvioTVSmart-Installer-Windows-2.3.7.exe.blockmap",
+          "url": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.9.6/NuvioTVSmart-Installer-Windows-2.3.7.exe.blockmap"
         }
       ],
       "web_release_url": "https://github.com/NuvioMedia/NuvioWeb/releases/latest",
